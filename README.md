@@ -1,3 +1,3 @@
 steps:
- cd shopnova-complete
+ cd matamix
  npm start
